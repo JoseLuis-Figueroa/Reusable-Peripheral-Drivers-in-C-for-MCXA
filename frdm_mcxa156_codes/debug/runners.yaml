@@ -1,0 +1,29 @@
+# Available runners configured by board.cmake.
+runners:
+- linkserver
+- jlink
+
+# Default flash runner if --runner is not given.
+flash-runner: linkserver
+
+# Default debug runner if --runner is not given.
+debug-runner: linkserver
+
+# Common runner configuration values.
+config:
+  board_dir: /home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/examples/_boards/frdmmcxa156
+  # Build outputs:
+  bin_file: frdm_mcxa156_codes.bin
+  elf_file: frdm_mcxa156_codes.elf
+  hex_file: frdm_mcxa156_codes.hex
+  # Host tools:
+  gdb: /home/jose-figueroa/.mcuxpressotools/arm-gnu-toolchain-14.2.rel1-x86_64-arm-none-eabi/bin/arm-none-eabi-gdb-py
+
+# Runner specific arguments
+args:
+  linkserver:
+    - --dt-flash=y
+    - --device=MCXA156:FRDM-MCXA156
+  jlink:
+    - --dt-flash=y
+    - --device=MCXA156

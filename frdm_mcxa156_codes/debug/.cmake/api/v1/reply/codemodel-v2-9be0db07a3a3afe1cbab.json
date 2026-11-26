@@ -1,0 +1,2848 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						8,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59,
+						60,
+						61,
+						62,
+						63,
+						64,
+						65,
+						66,
+						67,
+						68,
+						186,
+						187,
+						188,
+						189,
+						190,
+						191,
+						192,
+						193,
+						194,
+						195,
+						196,
+						197,
+						198,
+						199
+					],
+					"jsonFile" : "directory-.-debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "cmake/extension/flash",
+					"jsonFile" : "directory-cmake.extension.flash-debug-65fc420f1bbe7b92c647.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/cmake/extension/flash",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"build" : "cmake/extension/usage",
+					"jsonFile" : "directory-cmake.extension.usage-debug-0c7ffcf4bff87a7592be.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/cmake/extension/usage",
+					"targetIndexes" : 
+					[
+						18
+					]
+				},
+				{
+					"build" : "cmake/extension/reports",
+					"jsonFile" : "directory-cmake.extension.reports-debug-42a37ed040dfa68f0d00.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/cmake/extension/reports",
+					"targetIndexes" : 
+					[
+						1,
+						5,
+						12,
+						13,
+						14,
+						15
+					]
+				},
+				{
+					"build" : "devices/MCX/MCXA/MCXA156",
+					"childIndexes" : 
+					[
+						5,
+						7
+					],
+					"jsonFile" : "directory-devices.MCX.MCXA.MCXA156-debug-551639b9b3cb9e575277.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/devices/MCX/MCXA/MCXA156"
+				},
+				{
+					"build" : "devices/MCX/MCXA/MCXA156/drivers",
+					"childIndexes" : 
+					[
+						6
+					],
+					"jsonFile" : "directory-devices.MCX.MCXA.MCXA156.drivers-debug-9e682df8f1accf90982e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/devices/MCX/MCXA/MCXA156/drivers"
+				},
+				{
+					"build" : "devices/MCX/MCXA/MCXA153/drivers/romapi",
+					"jsonFile" : "directory-devices.MCX.MCXA.MCXA153.drivers.romapi-debug-fb05097ffb9326023685.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/devices/MCX/MCXA/MCXA153/drivers/romapi"
+				},
+				{
+					"build" : "arch/arm/CMSIS",
+					"jsonFile" : "directory-arch.arm.CMSIS-debug-7ccb87d0ec86454bb873.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/arch/arm/CMSIS"
+				},
+				{
+					"build" : "examples",
+					"childIndexes" : 
+					[
+						9
+					],
+					"jsonFile" : "directory-examples-debug-a1d7bd8f8399458b7b5c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/examples"
+				},
+				{
+					"build" : "examples/_boards/frdmmcxa156",
+					"jsonFile" : "directory-examples._boards.frdmmcxa156-debug-e9f64298eb89499e577c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 8,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/examples/_boards/frdmmcxa156"
+				},
+				{
+					"build" : "drivers/aoi",
+					"jsonFile" : "directory-drivers.aoi-debug-69db132ba2cb4bce557a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/aoi"
+				},
+				{
+					"build" : "drivers/cdog",
+					"jsonFile" : "directory-drivers.cdog-debug-edaf37789d3f0d419db3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cdog"
+				},
+				{
+					"build" : "drivers/common",
+					"jsonFile" : "directory-drivers.common-debug-e8c9b677d4b95b5b89c9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/common"
+				},
+				{
+					"build" : "drivers/crc",
+					"jsonFile" : "directory-drivers.crc-debug-b5c702c412ed9900586d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/crc"
+				},
+				{
+					"build" : "drivers/ctimer",
+					"jsonFile" : "directory-drivers.ctimer-debug-9869d25b6d1bfc6ad662.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/ctimer"
+				},
+				{
+					"build" : "drivers/dac_1",
+					"jsonFile" : "directory-drivers.dac_1-debug-ec2f557c1ced61e17bb2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/dac_1"
+				},
+				{
+					"build" : "drivers/edma4",
+					"jsonFile" : "directory-drivers.edma4-debug-dfc2527e9ca96d22d7aa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/edma4"
+				},
+				{
+					"build" : "drivers/edma_unified",
+					"jsonFile" : "directory-drivers.edma_unified-debug-30fa17bf0aea3abb66ae.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/edma_unified"
+				},
+				{
+					"build" : "drivers/eim",
+					"jsonFile" : "directory-drivers.eim-debug-30ab6fa3c25e036f5426.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/eim"
+				},
+				{
+					"build" : "drivers/eqdc",
+					"jsonFile" : "directory-drivers.eqdc-debug-1606d372b31b18e70b6b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/eqdc"
+				},
+				{
+					"build" : "drivers/erm",
+					"jsonFile" : "directory-drivers.erm-debug-3d45d7228005b6fd9584.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/erm"
+				},
+				{
+					"build" : "drivers/flexcan",
+					"jsonFile" : "directory-drivers.flexcan-debug-5eae8b143b2d85bdb5d0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexcan"
+				},
+				{
+					"build" : "drivers/flexio",
+					"jsonFile" : "directory-drivers.flexio-debug-9681507ec16ac9f79b68.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio"
+				},
+				{
+					"build" : "drivers/flexpwm",
+					"jsonFile" : "directory-drivers.flexpwm-debug-1505c8f67f035a12b160.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexpwm"
+				},
+				{
+					"build" : "drivers/glikey",
+					"jsonFile" : "directory-drivers.glikey-debug-dd5cbb9932d2c3fdc8ab.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/glikey"
+				},
+				{
+					"build" : "drivers/gpio",
+					"jsonFile" : "directory-drivers.gpio-debug-c13020b9a549243dd4a6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/gpio"
+				},
+				{
+					"build" : "drivers/i3c",
+					"jsonFile" : "directory-drivers.i3c-debug-3351de6a8266c341488a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/i3c"
+				},
+				{
+					"build" : "drivers/inputmux",
+					"jsonFile" : "directory-drivers.inputmux-debug-cce613d73c7517b3cb6c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/inputmux"
+				},
+				{
+					"build" : "drivers/lpadc",
+					"jsonFile" : "directory-drivers.lpadc-debug-70d7e28827bc3f5b6cd7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/lpadc"
+				},
+				{
+					"build" : "drivers/lpc_freqme",
+					"jsonFile" : "directory-drivers.lpc_freqme-debug-58d846a4ff94892a0c53.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/lpc_freqme"
+				},
+				{
+					"build" : "drivers/lpcmp",
+					"jsonFile" : "directory-drivers.lpcmp-debug-3f92c012a14281bcae2c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/lpcmp"
+				},
+				{
+					"build" : "drivers/lpi2c",
+					"jsonFile" : "directory-drivers.lpi2c-debug-765920c7c0660737bcc5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/lpi2c"
+				},
+				{
+					"build" : "drivers/lpspi",
+					"jsonFile" : "directory-drivers.lpspi-debug-5aad3a34652a89ed882a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/lpspi"
+				},
+				{
+					"build" : "drivers/lptmr",
+					"jsonFile" : "directory-drivers.lptmr-debug-d4a574a36b6459fee879.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/lptmr"
+				},
+				{
+					"build" : "drivers/lpuart",
+					"jsonFile" : "directory-drivers.lpuart-debug-010e84bdbb3001264996.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/lpuart"
+				},
+				{
+					"build" : "drivers/mcx_cmc",
+					"jsonFile" : "directory-drivers.mcx_cmc-debug-92f30afdd76ce129e0b0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/mcx_cmc"
+				},
+				{
+					"build" : "drivers/mcx_spc",
+					"jsonFile" : "directory-drivers.mcx_spc-debug-26ba6bed25cf1b6238e3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/mcx_spc"
+				},
+				{
+					"build" : "drivers/mcx_vbat",
+					"jsonFile" : "directory-drivers.mcx_vbat-debug-eff0cf4b274707c361c7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/mcx_vbat"
+				},
+				{
+					"build" : "drivers/opamp",
+					"jsonFile" : "directory-drivers.opamp-debug-1e7bff6bc9da2bd9765c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/opamp"
+				},
+				{
+					"build" : "drivers/ostimer",
+					"jsonFile" : "directory-drivers.ostimer-debug-3ad77e89beca93610f9a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/ostimer"
+				},
+				{
+					"build" : "drivers/port",
+					"jsonFile" : "directory-drivers.port-debug-897162ae30005394aed3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/port"
+				},
+				{
+					"build" : "drivers/pwm",
+					"jsonFile" : "directory-drivers.pwm-debug-d42a7a6990aa573fb71b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/pwm"
+				},
+				{
+					"build" : "drivers/smartcard",
+					"jsonFile" : "directory-drivers.smartcard-debug-54c813f3a3a90b53d5a9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/smartcard"
+				},
+				{
+					"build" : "drivers/trdc_1",
+					"jsonFile" : "directory-drivers.trdc_1-debug-bfc96dcd3750d866c001.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/trdc_1"
+				},
+				{
+					"build" : "drivers/utick",
+					"jsonFile" : "directory-drivers.utick-debug-0d44cf7bce0be501ced9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/utick"
+				},
+				{
+					"build" : "drivers/waketimer",
+					"jsonFile" : "directory-drivers.waketimer-debug-b44d459e1a7196d95413.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/waketimer"
+				},
+				{
+					"build" : "drivers/wuu",
+					"jsonFile" : "directory-drivers.wuu-debug-dc49afb2784502f3f817.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/wuu"
+				},
+				{
+					"build" : "drivers/wwdt",
+					"jsonFile" : "directory-drivers.wwdt-debug-648e2ccb3c16a153b30d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/wwdt"
+				},
+				{
+					"build" : "drivers/cache/armv7-m7",
+					"jsonFile" : "directory-drivers.cache.armv7-m7-debug-c837b160e8bb6a584d9c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/armv7-m7"
+				},
+				{
+					"build" : "drivers/cache/armv8-a",
+					"jsonFile" : "directory-drivers.cache.armv8-a-debug-96e72eeae47cdb9ccb9b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/armv8-a"
+				},
+				{
+					"build" : "drivers/cache/cache64",
+					"jsonFile" : "directory-drivers.cache.cache64-debug-281db486191ea27182e4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/cache64"
+				},
+				{
+					"build" : "drivers/cache/llc",
+					"jsonFile" : "directory-drivers.cache.llc-debug-601f98933ae3493475c9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/llc"
+				},
+				{
+					"build" : "drivers/cache/lmem",
+					"jsonFile" : "directory-drivers.cache.lmem-debug-a602ea6dcce4874661d9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/lmem"
+				},
+				{
+					"build" : "drivers/cache/lpcac",
+					"jsonFile" : "directory-drivers.cache.lpcac-debug-65e9ffc010a81a3c3652.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/lpcac"
+				},
+				{
+					"build" : "drivers/cache/lpcac_n4a_mcxn",
+					"jsonFile" : "directory-drivers.cache.lpcac_n4a_mcxn-debug-e6e108b4557abdee343c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/lpcac_n4a_mcxn"
+				},
+				{
+					"build" : "drivers/cache/lplmem",
+					"jsonFile" : "directory-drivers.cache.lplmem-debug-4503c0e4d3b15bba5c67.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/lplmem"
+				},
+				{
+					"build" : "drivers/cache/xcache",
+					"jsonFile" : "directory-drivers.cache.xcache-debug-678db64aeb3236aae29e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/cache/xcache"
+				},
+				{
+					"build" : "drivers/flexio/a-format",
+					"jsonFile" : "directory-drivers.flexio.a-format-debug-4ee0a9e1ef7efd35193e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/a-format"
+				},
+				{
+					"build" : "drivers/flexio/biss",
+					"jsonFile" : "directory-drivers.flexio.biss-debug-7ba234060c531bc4bb80.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/biss"
+				},
+				{
+					"build" : "drivers/flexio/camera",
+					"jsonFile" : "directory-drivers.flexio.camera-debug-774478c142cec1d71030.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/camera"
+				},
+				{
+					"build" : "drivers/flexio/endat2p2",
+					"jsonFile" : "directory-drivers.flexio.endat2p2-debug-1860a676445a531da4f9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/endat2p2"
+				},
+				{
+					"build" : "drivers/flexio/i2c",
+					"jsonFile" : "directory-drivers.flexio.i2c-debug-9612b7b17eef9c32a662.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/i2c"
+				},
+				{
+					"build" : "drivers/flexio/i2s",
+					"jsonFile" : "directory-drivers.flexio.i2s-debug-44a00d7a753f1fd75ee8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/i2s"
+				},
+				{
+					"build" : "drivers/flexio/mculcd",
+					"jsonFile" : "directory-drivers.flexio.mculcd-debug-e3769a216717f5c85d02.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/mculcd"
+				},
+				{
+					"build" : "drivers/flexio/qspi",
+					"jsonFile" : "directory-drivers.flexio.qspi-debug-b0f7924111c55c7adc49.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/qspi"
+				},
+				{
+					"build" : "drivers/flexio/spi",
+					"jsonFile" : "directory-drivers.flexio.spi-debug-0649f1f4d41bce7fcaa8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/spi"
+				},
+				{
+					"build" : "drivers/flexio/t-format",
+					"jsonFile" : "directory-drivers.flexio.t-format-debug-3577901b29d095f7d72f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/t-format"
+				},
+				{
+					"build" : "drivers/flexio/uart",
+					"jsonFile" : "directory-drivers.flexio.uart-debug-bbb662ed59d6fba17b91.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexio/uart"
+				},
+				{
+					"build" : "components",
+					"childIndexes" : 
+					[
+						69,
+						70,
+						71,
+						72,
+						73,
+						74,
+						75,
+						76,
+						77,
+						78,
+						79,
+						80,
+						82,
+						83,
+						85,
+						86,
+						87,
+						88,
+						89,
+						90,
+						91,
+						92,
+						93,
+						94,
+						95,
+						96,
+						97,
+						98,
+						99,
+						100,
+						101,
+						102,
+						103,
+						104,
+						105,
+						106,
+						107,
+						108,
+						109,
+						110,
+						111,
+						112,
+						113,
+						114,
+						115,
+						116,
+						117,
+						118,
+						119,
+						120,
+						121,
+						122,
+						123,
+						124,
+						125,
+						126,
+						127,
+						128,
+						129,
+						130,
+						131,
+						132,
+						133,
+						136,
+						137,
+						138,
+						139,
+						140,
+						141,
+						142,
+						143,
+						144,
+						145,
+						146,
+						147,
+						148,
+						149,
+						150,
+						151,
+						152,
+						153,
+						154,
+						155,
+						156,
+						157,
+						158,
+						161,
+						163,
+						164,
+						165,
+						166,
+						167,
+						168,
+						169,
+						170,
+						171,
+						172,
+						173,
+						174,
+						175,
+						176,
+						177,
+						178,
+						179,
+						180,
+						181,
+						182,
+						183,
+						184,
+						185
+					],
+					"jsonFile" : "directory-components-debug-27248c375c2fe8f0d19e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components"
+				},
+				{
+					"build" : "components/assert",
+					"jsonFile" : "directory-components.assert-debug-fd91aa340a0a9029aa96.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/assert"
+				},
+				{
+					"build" : "components/audio",
+					"jsonFile" : "directory-components.audio-debug-48a322fd07c9717ec880.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/audio"
+				},
+				{
+					"build" : "components/aws_iot",
+					"jsonFile" : "directory-components.aws_iot-debug-9be3a490357829766950.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/aws_iot"
+				},
+				{
+					"build" : "components/button",
+					"jsonFile" : "directory-components.button-debug-43f29ff27a09408f26ff.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/button"
+				},
+				{
+					"build" : "components/common_task",
+					"jsonFile" : "directory-components.common_task-debug-d037f7046db701b81f28.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/common_task"
+				},
+				{
+					"build" : "components/coremark",
+					"jsonFile" : "directory-components.coremark-debug-cc64d47e56d9c07a1d81.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/coremark"
+				},
+				{
+					"build" : "components/crc",
+					"jsonFile" : "directory-components.crc-debug-7a2f959102af66a3e38f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/crc"
+				},
+				{
+					"build" : "components/debug_console",
+					"jsonFile" : "directory-components.debug_console-debug-1f1c74fd7520c644ffeb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/debug_console"
+				},
+				{
+					"build" : "components/debug_console_lite",
+					"jsonFile" : "directory-components.debug_console_lite-debug-454a6992771a56e0f7c4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/debug_console_lite"
+				},
+				{
+					"build" : "components/display",
+					"jsonFile" : "directory-components.display-debug-19bbeac5bfe09f855e30.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/display"
+				},
+				{
+					"build" : "components/exception_handling",
+					"jsonFile" : "directory-components.exception_handling-debug-cfc9fdebb9cf29b8fce0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/exception_handling"
+				},
+				{
+					"build" : "components/flash",
+					"childIndexes" : 
+					[
+						81
+					],
+					"jsonFile" : "directory-components.flash-debug-bca440f892634dee24e4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/flash"
+				},
+				{
+					"build" : "components/flash/mflash/mcxa",
+					"jsonFile" : "directory-components.flash.mflash.mcxa-debug-64c382f25027fd6967a3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 80,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/flash/mflash/mcxa"
+				},
+				{
+					"build" : "components/gpio",
+					"jsonFile" : "directory-components.gpio-debug-d033d24e3b93cfd6fb13.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/gpio"
+				},
+				{
+					"build" : "components/i2c",
+					"childIndexes" : 
+					[
+						84
+					],
+					"jsonFile" : "directory-components.i2c-debug-17829045491ecd392600.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/i2c"
+				},
+				{
+					"build" : "components/i2c/muxes",
+					"jsonFile" : "directory-components.i2c.muxes-debug-9525b4f1899b30486779.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 83,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/i2c/muxes"
+				},
+				{
+					"build" : "components/internal_flash",
+					"jsonFile" : "directory-components.internal_flash-debug-f2ec85af1225710880fe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/internal_flash"
+				},
+				{
+					"build" : "components/led",
+					"jsonFile" : "directory-components.led-debug-42c463092617ea9976f3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/led"
+				},
+				{
+					"build" : "components/lists",
+					"jsonFile" : "directory-components.lists-debug-2c373a56130a166d3b32.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/lists"
+				},
+				{
+					"build" : "components/log",
+					"jsonFile" : "directory-components.log-debug-bf6dd4cbfb2766d686f1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/log"
+				},
+				{
+					"build" : "components/mem_manager",
+					"jsonFile" : "directory-components.mem_manager-debug-3b1fa6c987134ea88549.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/mem_manager"
+				},
+				{
+					"build" : "components/messaging",
+					"jsonFile" : "directory-components.messaging-debug-4645490d7bebe128ff75.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/messaging"
+				},
+				{
+					"build" : "components/misc_utilities",
+					"jsonFile" : "directory-components.misc_utilities-debug-72738d0d3417b677e4d7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/misc_utilities"
+				},
+				{
+					"build" : "components/osa",
+					"jsonFile" : "directory-components.osa-debug-7f73e0d1fa40050f96ef.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/osa"
+				},
+				{
+					"build" : "components/panic",
+					"jsonFile" : "directory-components.panic-debug-1e82543d840d8c45f3ec.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/panic"
+				},
+				{
+					"build" : "components/pmic",
+					"jsonFile" : "directory-components.pmic-debug-c04ddc582a6ca0b35647.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/pmic"
+				},
+				{
+					"build" : "components/power_manager",
+					"jsonFile" : "directory-components.power_manager-debug-674301ce16b0ed9ee1d4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/power_manager"
+				},
+				{
+					"build" : "components/pwm",
+					"jsonFile" : "directory-components.pwm-debug-dad91fd031ac5ac224cb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/pwm"
+				},
+				{
+					"build" : "components/reset",
+					"jsonFile" : "directory-components.reset-debug-53e7a0e5ba0d487a940d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/reset"
+				},
+				{
+					"build" : "components/reset1",
+					"jsonFile" : "directory-components.reset1-debug-5e1fc26336aeb8a78c69.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/reset1"
+				},
+				{
+					"build" : "components/rng",
+					"jsonFile" : "directory-components.rng-debug-d405303859dfb35c6c9a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/rng"
+				},
+				{
+					"build" : "components/rpmsg",
+					"jsonFile" : "directory-components.rpmsg-debug-0d46f18b09791d03ef1d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/rpmsg"
+				},
+				{
+					"build" : "components/rtc",
+					"jsonFile" : "directory-components.rtc-debug-8ee8cc9950e5b010a02d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/rtc"
+				},
+				{
+					"build" : "components/sensor",
+					"jsonFile" : "directory-components.sensor-debug-bcffee030151b3ea6439.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/sensor"
+				},
+				{
+					"build" : "components/serial_manager",
+					"jsonFile" : "directory-components.serial_manager-debug-125bba0cbc3928516e4d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/serial_manager"
+				},
+				{
+					"build" : "components/shell",
+					"jsonFile" : "directory-components.shell-debug-5333ab0dedf6de57cefc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/shell"
+				},
+				{
+					"build" : "components/spi",
+					"jsonFile" : "directory-components.spi-debug-f69ca7807d68f7dac623.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/spi"
+				},
+				{
+					"build" : "components/str",
+					"jsonFile" : "directory-components.str-debug-4acca68449d418254053.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/str"
+				},
+				{
+					"build" : "components/timer",
+					"jsonFile" : "directory-components.timer-debug-a1f15bf3c5638483ff3d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/timer"
+				},
+				{
+					"build" : "components/timer_manager",
+					"jsonFile" : "directory-components.timer_manager-debug-dac73da4c8c4cde4b44e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/timer_manager"
+				},
+				{
+					"build" : "components/time_stamp",
+					"jsonFile" : "directory-components.time_stamp-debug-86edfe9cb60a266446b6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/time_stamp"
+				},
+				{
+					"build" : "components/touch",
+					"jsonFile" : "directory-components.touch-debug-5f1feca749470f3e9eb5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/touch"
+				},
+				{
+					"build" : "components/uart",
+					"jsonFile" : "directory-components.uart-debug-1c4b8a57fca2d365d3bb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/uart"
+				},
+				{
+					"build" : "components/video",
+					"jsonFile" : "directory-components.video-debug-bd0ab2c477dcbe2b092e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/video"
+				},
+				{
+					"build" : "components/phy",
+					"jsonFile" : "directory-components.phy-debug-32cbe31f738db7d6f5a3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/phy"
+				},
+				{
+					"build" : "components/IS42SM16800H",
+					"jsonFile" : "directory-components.IS42SM16800H-debug-e58ed37ef0f0ceec8081.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/IS42SM16800H"
+				},
+				{
+					"build" : "components/adc_sensor",
+					"jsonFile" : "directory-components.adc_sensor-debug-770dfe7cc0677d1207dd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/adc_sensor"
+				},
+				{
+					"build" : "components/conn_fwloader",
+					"jsonFile" : "directory-components.conn_fwloader-debug-d806de3fea0a2a9a0988.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/conn_fwloader"
+				},
+				{
+					"build" : "components/ele_crypto",
+					"jsonFile" : "directory-components.ele_crypto-debug-4e0013be63b98c21a104.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/ele_crypto"
+				},
+				{
+					"build" : "components/v2x_base",
+					"jsonFile" : "directory-components.v2x_base-debug-0fae6bf5d50fbf6408a4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/v2x_base"
+				},
+				{
+					"build" : "components/v2x_fce",
+					"jsonFile" : "directory-components.v2x_fce-debug-0dc6a0b0bc6ea08916fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/v2x_fce"
+				},
+				{
+					"build" : "components/i3c_bus",
+					"jsonFile" : "directory-components.i3c_bus-debug-e0ed265f6866c1a0b341.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/i3c_bus"
+				},
+				{
+					"build" : "components/imx_sm_crc",
+					"jsonFile" : "directory-components.imx_sm_crc-debug-54dba6a514d1d81f619c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/imx_sm_crc"
+				},
+				{
+					"build" : "components/imu_adapter",
+					"jsonFile" : "directory-components.imu_adapter-debug-cbe781cbed54d72bcbd8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/imu_adapter"
+				},
+				{
+					"build" : "components/mt48lc2m32b2",
+					"jsonFile" : "directory-components.mt48lc2m32b2-debug-e73c73fe940283cefbbd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/mt48lc2m32b2"
+				},
+				{
+					"build" : "components/mt48lc4m16a2",
+					"jsonFile" : "directory-components.mt48lc4m16a2-debug-3ca08d2aa1037169c63b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/mt48lc4m16a2"
+				},
+				{
+					"build" : "components/mx25_flash",
+					"jsonFile" : "directory-components.mx25_flash-debug-15d4fbff9f727f172165.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/mx25_flash"
+				},
+				{
+					"build" : "components/mx25l_flash",
+					"jsonFile" : "directory-components.mx25l_flash-debug-3908842e38c0f251f3c1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/mx25l_flash"
+				},
+				{
+					"build" : "components/mx25r_flash",
+					"jsonFile" : "directory-components.mx25r_flash-debug-7b4bd943a168d64e99b7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/mx25r_flash"
+				},
+				{
+					"build" : "components/rtt",
+					"jsonFile" : "directory-components.rtt-debug-f33ed7aabfd2e87c305a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/rtt"
+				},
+				{
+					"build" : "components/scmi",
+					"jsonFile" : "directory-components.scmi-debug-8e70a3b1d465932c7598.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/scmi"
+				},
+				{
+					"build" : "components/sdu",
+					"jsonFile" : "directory-components.sdu-debug-ebf5d84df1a5923e99b2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/sdu"
+				},
+				{
+					"build" : "components/slcd_engine",
+					"jsonFile" : "directory-components.slcd_engine-debug-0871733a8657faab99e3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/slcd_engine"
+				},
+				{
+					"build" : "components/smt",
+					"jsonFile" : "directory-components.smt-debug-d508273f4f834ba121fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/smt"
+				},
+				{
+					"build" : "components/srtm",
+					"childIndexes" : 
+					[
+						134,
+						135
+					],
+					"jsonFile" : "directory-components.srtm-debug-30a26570c690314f1ec8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/srtm"
+				},
+				{
+					"build" : "components/srtm/channels",
+					"jsonFile" : "directory-components.srtm.channels-debug-17600b429b5a16ad8c19.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 133,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/srtm/channels"
+				},
+				{
+					"build" : "components/srtm/services",
+					"jsonFile" : "directory-components.srtm.services-debug-5842e4d2be7f360b37e6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 133,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/srtm/services"
+				},
+				{
+					"build" : "components/sx1502",
+					"jsonFile" : "directory-components.sx1502-debug-5255880d72ccde050657.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/sx1502"
+				},
+				{
+					"build" : "components/wifi_bt_module",
+					"jsonFile" : "directory-components.wifi_bt_module-debug-5e0e62a6d54e4130b28e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/wifi_bt_module"
+				},
+				{
+					"build" : "components/smbus",
+					"jsonFile" : "directory-components.smbus-debug-78acd03e47e849119e71.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/smbus"
+				},
+				{
+					"build" : "components/debug_console_rtt",
+					"jsonFile" : "directory-components.debug_console_rtt-debug-82cd2225e4c4968e6594.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/debug_console_rtt"
+				},
+				{
+					"build" : "components/semihost",
+					"jsonFile" : "directory-components.semihost-debug-df6d8afdae3d969d1c76.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/semihost"
+				},
+				{
+					"build" : "components/notifier",
+					"jsonFile" : "directory-components.notifier-debug-ffe5255b0228eea1df7f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/notifier"
+				},
+				{
+					"build" : "components/ele_base_api",
+					"jsonFile" : "directory-components.ele_base_api-debug-13063108dfab27bc037f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/ele_base_api"
+				},
+				{
+					"build" : "components/format",
+					"jsonFile" : "directory-components.format-debug-c488a5a6093d9c50574a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/format"
+				},
+				{
+					"build" : "components/mpi_loader",
+					"jsonFile" : "directory-components.mpi_loader-debug-9f44c2b50051f0fe3556.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/mpi_loader"
+				},
+				{
+					"build" : "components/pinctrl",
+					"jsonFile" : "directory-components.pinctrl-debug-8c0e7242515ed103b299.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/pinctrl"
+				},
+				{
+					"build" : "components/clock",
+					"jsonFile" : "directory-components.clock-debug-015ae5c077933f7cd63b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/clock"
+				},
+				{
+					"build" : "components/silicon_id",
+					"jsonFile" : "directory-components.silicon_id-debug-9c439267a3b94ad002f4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/silicon_id"
+				},
+				{
+					"build" : "components/sm",
+					"jsonFile" : "directory-components.sm-debug-564f16ce9c761698fb3e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/sm"
+				},
+				{
+					"build" : "components/systick_timer",
+					"jsonFile" : "directory-components.systick_timer-debug-04d16f03d134410fbf6f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/systick_timer"
+				},
+				{
+					"build" : "components/timer_lptmr",
+					"jsonFile" : "directory-components.timer_lptmr-debug-06792fd88b5cc6e20504.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/timer_lptmr"
+				},
+				{
+					"build" : "components/unity",
+					"jsonFile" : "directory-components.unity-debug-b7541e410d8b1f2743e9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/unity"
+				},
+				{
+					"build" : "components/power",
+					"jsonFile" : "directory-components.power-debug-f67666e6e70e24ff26f1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/power"
+				},
+				{
+					"build" : "components/codec",
+					"jsonFile" : "directory-components.codec-debug-bd1cea63d3ddd2dc7b20.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/codec"
+				},
+				{
+					"build" : "components/expander",
+					"jsonFile" : "directory-components.expander-debug-8f2aaad7af412a713a47.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/expander"
+				},
+				{
+					"build" : "components/edgefast_wifi",
+					"jsonFile" : "directory-components.edgefast_wifi-debug-c3e8f96d4e35707e8a3c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/edgefast_wifi"
+				},
+				{
+					"build" : "components/eeprom_emulation",
+					"jsonFile" : "directory-components.eeprom_emulation-debug-b4b4b51610f46515af3e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/eeprom_emulation"
+				},
+				{
+					"build" : "components/eeprom_emulation_k4",
+					"jsonFile" : "directory-components.eeprom_emulation_k4-debug-3297d9fc29c18697e383.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/eeprom_emulation_k4"
+				},
+				{
+					"build" : "components/storage",
+					"childIndexes" : 
+					[
+						159,
+						160
+					],
+					"jsonFile" : "directory-components.storage-debug-5419d496a2fba2e1f26a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/storage"
+				},
+				{
+					"build" : "components/storage/stream",
+					"jsonFile" : "directory-components.storage.stream-debug-50accea9589b0e015e8c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 158,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/storage/stream"
+				},
+				{
+					"build" : "components/storage/flash_map",
+					"jsonFile" : "directory-components.storage.flash_map-debug-7912d57828686239c7ee.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 158,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/storage/flash_map"
+				},
+				{
+					"build" : "components/debug",
+					"childIndexes" : 
+					[
+						162
+					],
+					"jsonFile" : "directory-components.debug-debug-56a0a2fc32d157317ffb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/debug"
+				},
+				{
+					"build" : "components/debug/coredump",
+					"jsonFile" : "directory-components.debug.coredump-debug-280adf9d3c80a343d4bd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 161,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/debug/coredump"
+				},
+				{
+					"build" : "components/gen_hal",
+					"jsonFile" : "directory-components.gen_hal-debug-6031b01b1e6050affce4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/gen_hal"
+				},
+				{
+					"build" : "components/lce",
+					"jsonFile" : "directory-components.lce-debug-4864a9d05d514d64100b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/lce"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_dspi",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_dspi-debug-5deed95402dcc7d52248.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_dspi"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_ecspi",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_ecspi-debug-6dd9cbc5afa2474b39c5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_ecspi"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_enet",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_enet-debug-cf2359ca156d287c1d5f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_enet"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_enet_phy",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_enet_phy-debug-7051cd63ab3961f17e87.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_enet_phy"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_flexcomm",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_flexcomm-debug-d340a8c7f14ed5257e75.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_flexcomm"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_gpio",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_gpio-debug-aa7afbb90851ef5d46e0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_gpio"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_i2c",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_i2c-debug-1ee08d8264731fb29d17.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_i2c"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_ii2c",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_ii2c-debug-ff1d17e461869cf9d60a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_ii2c"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_iuart",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_iuart-debug-e4d4d2c3896c359b1c88.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_iuart"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_lpc_gpio",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_lpc_gpio-debug-a038b620c83ff65c37b9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_lpc_gpio"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_lpc_i2c",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_lpc_i2c-debug-4f8407a01643762f9b84.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_lpc_i2c"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_lpc_vspi",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_lpc_vspi-debug-95307b61ce2ade1dfe51.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_lpc_vspi"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_lpc_vusart",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_lpc_vusart-debug-13d6e188d729a7bb594c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_lpc_vusart"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_lpi2c",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_lpi2c-debug-71ae322eae384d668ca3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_lpi2c"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_lpsci",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_lpsci-debug-1f6637ec8315bd03f1af.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_lpsci"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_lpspi",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_lpspi-debug-df67f7009d085b752632.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_lpspi"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_lpuart",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_lpuart-debug-0d186d459b586584b325.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_lpuart"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_mcx_enet",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_mcx_enet-debug-e017eedfe79f23b156e8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_mcx_enet"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_mcx_flash",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_mcx_flash-debug-2b414d1e80350c0f6dc0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_mcx_flash"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_spi",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_spi-debug-eeedd720abb6fbba7cd4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_spi"
+				},
+				{
+					"build" : "components/cmsis_drivers/cmsis_uart",
+					"jsonFile" : "directory-components.cmsis_drivers.cmsis_uart-debug-84eee9455c737b612b26.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 68,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/cmsis_drivers/cmsis_uart"
+				},
+				{
+					"build" : "rtos/freertos/freertos-kernel",
+					"jsonFile" : "directory-rtos.freertos.freertos-kernel-debug-8af6ca2c484353705f5a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/rtos/freertos/freertos-kernel"
+				},
+				{
+					"build" : "middleware/usb",
+					"jsonFile" : "directory-middleware.usb-debug-438b6066c17e11494616.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/usb"
+				},
+				{
+					"build" : "middleware/fatfs",
+					"jsonFile" : "directory-middleware.fatfs-debug-4334c781868e81011d45.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/fatfs"
+				},
+				{
+					"build" : "middleware/littlefs",
+					"jsonFile" : "directory-middleware.littlefs-debug-ebc239606dd5731ab424.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/littlefs"
+				},
+				{
+					"build" : "middleware/rtcesl",
+					"jsonFile" : "directory-middleware.rtcesl-debug-b716653d095bcd0761d8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/rtcesl"
+				},
+				{
+					"build" : "middleware/motor_control",
+					"jsonFile" : "directory-middleware.motor_control-debug-6c0b6b9ef8007af2dafb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/motor_control"
+				},
+				{
+					"build" : "examples/lvgl_examples/lvgl_sdk",
+					"jsonFile" : "directory-examples.lvgl_examples.lvgl_sdk-debug-14112e2e1b27130ebca1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/examples/lvgl_examples/lvgl_sdk"
+				},
+				{
+					"build" : "middleware/mcuboot_opensource",
+					"jsonFile" : "directory-middleware.mcuboot_opensource-debug-d9ed4a2201941356401d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/mcuboot_opensource"
+				},
+				{
+					"build" : "middleware/freemaster/mcux",
+					"jsonFile" : "directory-middleware.freemaster.mcux-debug-4274514d5599c0ae733f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/freemaster/mcux"
+				},
+				{
+					"build" : "middleware/safety_iec60730b",
+					"jsonFile" : "directory-middleware.safety_iec60730b-debug-008f1e01d59e7796ef9d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/safety_iec60730b"
+				},
+				{
+					"build" : "middleware/cadence",
+					"jsonFile" : "directory-middleware.cadence-debug-33de9cc845660d89fab0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/cadence"
+				},
+				{
+					"build" : "middleware/emwin",
+					"jsonFile" : "directory-middleware.emwin-debug-144592c82728656689c1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/emwin"
+				},
+				{
+					"build" : "middleware/canopennode",
+					"jsonFile" : "directory-middleware.canopennode-debug-b9db015fd6822ec2e890.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/canopennode"
+				},
+				{
+					"build" : "middleware/mstp-lib",
+					"jsonFile" : "directory-middleware.mstp-lib-debug-0300f27c421e0c139570.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/middleware/mstp-lib"
+				}
+			],
+			"name" : "debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59,
+						60,
+						61,
+						62,
+						63,
+						64,
+						65,
+						66,
+						67,
+						68,
+						69,
+						70,
+						71,
+						72,
+						73,
+						74,
+						75,
+						76,
+						77,
+						78,
+						79,
+						80,
+						81,
+						82,
+						83,
+						84,
+						85,
+						86,
+						87,
+						88,
+						89,
+						90,
+						91,
+						92,
+						93,
+						94,
+						95,
+						96,
+						97,
+						98,
+						99,
+						100,
+						101,
+						102,
+						103,
+						104,
+						105,
+						106,
+						107,
+						108,
+						109,
+						110,
+						111,
+						112,
+						113,
+						114,
+						115,
+						116,
+						117,
+						118,
+						119,
+						120,
+						121,
+						122,
+						123,
+						124,
+						125,
+						126,
+						127,
+						128,
+						129,
+						130,
+						131,
+						132,
+						133,
+						134,
+						135,
+						136,
+						137,
+						138,
+						139,
+						140,
+						141,
+						142,
+						143,
+						144,
+						145,
+						146,
+						147,
+						148,
+						149,
+						150,
+						151,
+						152,
+						153,
+						154,
+						155,
+						156,
+						157,
+						158,
+						159,
+						160,
+						161,
+						162,
+						163,
+						164,
+						165,
+						166,
+						167,
+						168,
+						169,
+						170,
+						171,
+						172,
+						173,
+						174,
+						175,
+						176,
+						177,
+						178,
+						179,
+						180,
+						181,
+						182,
+						183,
+						184,
+						185,
+						186,
+						187,
+						188,
+						189,
+						190,
+						191,
+						192,
+						193,
+						194,
+						195,
+						196,
+						197,
+						198,
+						199
+					],
+					"name" : "frdm_mcxa156_codes",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "attach::@dac8187c30f26610133b",
+					"jsonFile" : "target-attach-debug-c997da38efd046682b7a.json",
+					"name" : "attach",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "dashboard::@7f73aa44d57b7279e1d5",
+					"jsonFile" : "target-dashboard-debug-480733d8320b3cd29dcf.json",
+					"name" : "dashboard",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "debug::@dac8187c30f26610133b",
+					"jsonFile" : "target-debug-debug-f6e081635c8e4aa34462.json",
+					"name" : "debug",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "debugserver::@dac8187c30f26610133b",
+					"jsonFile" : "target-debugserver-debug-28ace29592f6bbcec689.json",
+					"name" : "debugserver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "flash::@dac8187c30f26610133b",
+					"jsonFile" : "target-flash-debug-e8e389cbd44b284cd813.json",
+					"name" : "flash",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "footprint::@7f73aa44d57b7279e1d5",
+					"jsonFile" : "target-footprint-debug-e3a9526d43a64e85bffa.json",
+					"name" : "footprint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "frdm_mcxa156_codes::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-frdm_mcxa156_codes-debug-2368f7946b2bc8ae882b.json",
+					"name" : "frdm_mcxa156_codes",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "guiconfig::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-guiconfig-debug-61e5a07114f98e872ccd.json",
+					"name" : "guiconfig",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hardenconfig::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hardenconfig-debug-7323fd57fad8c10e6df5.json",
+					"name" : "hardenconfig",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "manifest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-manifest-debug-47f2defd4b4adf41c49a.json",
+					"name" : "manifest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "menuconfig::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-menuconfig-debug-8392a5820fa2145b7946.json",
+					"name" : "menuconfig",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pristine::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pristine-debug-94708bccbe981703bddd.json",
+					"name" : "pristine",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ram_plot::@7f73aa44d57b7279e1d5",
+					"jsonFile" : "target-ram_plot-debug-60a0b8b7c392c12add3c.json",
+					"name" : "ram_plot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ram_report::@7f73aa44d57b7279e1d5",
+					"jsonFile" : "target-ram_report-debug-4ce1ee959ce453872c36.json",
+					"name" : "ram_report",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "rom_plot::@7f73aa44d57b7279e1d5",
+					"jsonFile" : "target-rom_plot-debug-f3a648e11b86232693ee.json",
+					"name" : "rom_plot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "rom_report::@7f73aa44d57b7279e1d5",
+					"jsonFile" : "target-rom_report-debug-b5d2ce4e1078b269119f.json",
+					"name" : "rom_report",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "runners_yaml_props_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-runners_yaml_props_target-debug-7c3fff0729ea28da2441.json",
+					"name" : "runners_yaml_props_target",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "traceconfig::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-traceconfig-debug-fcbc60eb34f8f00e664b.json",
+					"name" : "traceconfig",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "usage::@8ec01537637d7c5065b0",
+					"jsonFile" : "target-usage-debug-71f5d57a8afef61f5c84.json",
+					"name" : "usage",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/debug",
+		"source" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

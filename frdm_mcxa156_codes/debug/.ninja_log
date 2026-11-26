@@ -1,0 +1,25 @@
+# ninja log v7
+5	50	1795725740331028324	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/devices/MCX/MCXA/MCXA156/gcc/startup_MCXA156.S.obj	c7143ca00d7afdd6
+6	207	1795725740331585538	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/devices/MCX/MCXA/MCXA156/drivers/fsl_reset.c.obj	42d41b1362c4ebe7
+50	209	1795725740375733783	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/debug_console_lite/fsl_debug_console.c.obj	51aa1128653d972b
+11	226	1795725740336255667	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/gpio/fsl_gpio.c.obj	f5bad0a76b024003
+19	243	1795725740344255847	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/mcx_spc/fsl_spc.c.obj	2064339c62433a93
+7	252	1795725740333217714	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/common/fsl_common_arm.c.obj	fdaabb3fc481e4c4
+7	256	1795725740332255577	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/common/fsl_common.c.obj	416796bc41ae0eef
+20	291	1795725740345255870	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/assert/fsl_assert.c.obj	aae87349c3481fe0
+230	292	1795725740555260609	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/misc_utilities/fsl_memcpy.S.obj	5668bb3fc05a88f
+209	294	1795725740534260135	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/misc_utilities/fsl_sbrk.c.obj	c0df5ca7d9218c1
+244	301	1795725740569260925	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/misc_utilities/fsl_memset.S.obj	32b6d3794d50103d
+208	312	1795725740533260113	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/misc_utilities/fsl_syscall_stub.c.obj	f408c29fd0d2d7ce
+5	327	1795725740330255531	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/devices/MCX/MCXA/MCXA156/system_MCXA156.c.obj	132137cb0ebc58fb
+291	431	1795725740616351664	CMakeFiles/frdm_mcxa156_codes.dir/frdmmcxa156/frdmmcxa156/board.c.obj	4d15addc6dad72a
+16	447	1795725740341255780	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/lpuart/fsl_lpuart.c.obj	3894ab7d88eb6c0f
+256	469	1795725740582123574	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/uart/fsl_adapter_lpuart.c.obj	7ec3db2be7b3e9af
+312	474	1795725740637262460	CMakeFiles/frdm_mcxa156_codes.dir/led_blinky.c.obj	c4799a4156d21c56
+256	493	1795725740581261196	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/components/str/fsl_str.c.obj	986a8b9e4469ac92
+294	493	1795725740619262054	CMakeFiles/frdm_mcxa156_codes.dir/frdmmcxa156/led_blinky/pin_mux.c.obj	3a1a985f2e88a3ba
+328	532	1795725740653262821	CMakeFiles/frdm_mcxa156_codes.dir/led_blinky/peripherals.c.obj	6c47f1333401928e
+6	538	1795725740331255554	CMakeFiles/frdm_mcxa156_codes.dir/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/devices/MCX/MCXA/MCXA156/drivers/fsl_clock.c.obj	d38a6f6c2577684
+301	569	1795725740626262212	CMakeFiles/frdm_mcxa156_codes.dir/frdmmcxa156/led_blinky/hardware_init.c.obj	709857d428676809
+292	589	1795725740617262009	CMakeFiles/frdm_mcxa156_codes.dir/frdmmcxa156/frdmmcxa156/clock_config.c.obj	d368bb88febf0b6b
+589	651	1795725740914268712	frdm_mcxa156_codes.elf	5262ed9be6becf5d

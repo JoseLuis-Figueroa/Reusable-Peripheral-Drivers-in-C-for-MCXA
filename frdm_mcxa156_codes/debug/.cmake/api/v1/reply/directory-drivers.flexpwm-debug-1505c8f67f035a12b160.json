@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "drivers/flexpwm",
+		"source" : "/home/jose-figueroa/mcuxpresso/SDK/frdm_mcxa156/mcuxsdk/drivers/flexpwm"
+	}
+}
