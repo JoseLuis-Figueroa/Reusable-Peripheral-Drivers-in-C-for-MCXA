@@ -1,4 +1,4 @@
-# led_blinky_peripheral
+# mcxa156_application
 
 ## Overview
 The LED Blinky demo application provides a sanity check for the new SDK build environments and board bring up. The LED Blinky demo 

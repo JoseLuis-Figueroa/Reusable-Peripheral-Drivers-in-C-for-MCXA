@@ -521,6 +521,8 @@ _Python3_EXECUTABLE:INTERNAL=/home/jose-figueroa/.mcuxpressotools/.mcux-venv-3.1
 //Python3 Properties
 _Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;12;12;64;<none>;cpython-312-x86_64-linux-gnu.so;abi3;/home/jose-figueroa/.mcuxpressotools/python-3.12/lib/python3.12;/home/jose-figueroa/.mcuxpressotools/.mcux-venv-3.12/lib/python3.12;/home/jose-figueroa/.mcuxpressotools/.mcux-venv-3.12/lib/python3.12/site-packages;/home/jose-figueroa/.mcuxpressotools/.mcux-venv-3.12/lib/python3.12/site-packages
 _Python3_INTERPRETER_SIGNATURE:INTERNAL=f148738777aa311eedff5893f24bbbeb
+//Interpreter reason failure
+_Python3_Interpreter_REASON_FAILURE:INTERNAL=
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=
 

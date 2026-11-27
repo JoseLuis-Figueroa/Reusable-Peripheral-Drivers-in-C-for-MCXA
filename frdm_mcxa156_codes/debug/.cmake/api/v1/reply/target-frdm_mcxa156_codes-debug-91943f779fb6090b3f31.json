@@ -1400,11 +1400,11 @@
 				},
 				{
 					"backtrace" : 84,
-					"path" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/frdmmcxa156/led_blinky"
+					"path" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/frdmmcxa156/mcxa156_application"
 				},
 				{
 					"backtrace" : 87,
-					"path" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/led_blinky"
+					"path" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/mcxa156_application"
 				},
 				{
 					"backtrace" : 88,
@@ -1507,11 +1507,11 @@
 				},
 				{
 					"backtrace" : 84,
-					"path" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/frdmmcxa156/led_blinky"
+					"path" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/frdmmcxa156/mcxa156_application"
 				},
 				{
 					"backtrace" : 87,
-					"path" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/led_blinky"
+					"path" : "/home/jose-figueroa/Documents/Repositories/Embedded-Systems/Reusable-Peripheral-Drivers-in-C-for-MCXA/frdm_mcxa156_codes/mcxa156_application"
 				},
 				{
 					"backtrace" : 88,
@@ -2162,40 +2162,40 @@
 		{
 			"backtrace" : 212,
 			"compileGroupIndex" : 0,
-			"path" : "frdmmcxa156/led_blinky/pin_mux.c",
+			"path" : "frdmmcxa156/mcxa156_application/pin_mux.c",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 213,
-			"path" : "frdmmcxa156/led_blinky/pin_mux.h",
+			"path" : "frdmmcxa156/mcxa156_application/pin_mux.h",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 215,
-			"path" : "frdmmcxa156/led_blinky/app.h",
+			"path" : "frdmmcxa156/mcxa156_application/app.h",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 216,
 			"compileGroupIndex" : 0,
-			"path" : "frdmmcxa156/led_blinky/hardware_init.c",
+			"path" : "frdmmcxa156/mcxa156_application/hardware_init.c",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 218,
 			"compileGroupIndex" : 0,
-			"path" : "led_blinky.c",
+			"path" : "mcxa156_application.c",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 220,
 			"compileGroupIndex" : 0,
-			"path" : "led_blinky/peripherals.c",
+			"path" : "mcxa156_application/peripherals.c",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 221,
-			"path" : "led_blinky/peripherals.h",
+			"path" : "mcxa156_application/peripherals.h",
 			"sourceGroupIndex" : 0
 		}
 	],

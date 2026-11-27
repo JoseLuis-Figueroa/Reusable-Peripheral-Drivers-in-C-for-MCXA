@@ -28,19 +28,19 @@ mcux_add_include(
 )
 
 mcux_add_source(
-    SOURCES led_blinky/pin_mux.c
-            led_blinky/pin_mux.h
+    SOURCES mcxa156_application/pin_mux.c
+            mcxa156_application/pin_mux.h
 )
 
 mcux_add_include(
-    INCLUDES led_blinky
+    INCLUDES mcxa156_application
 )
 
 mcux_add_source(
-    SOURCES led_blinky/app.h
-            led_blinky/hardware_init.c
+    SOURCES mcxa156_application/app.h
+            mcxa156_application/hardware_init.c
 )
 
 mcux_add_include(
-    INCLUDES led_blinky
+    INCLUDES mcxa156_application
 )

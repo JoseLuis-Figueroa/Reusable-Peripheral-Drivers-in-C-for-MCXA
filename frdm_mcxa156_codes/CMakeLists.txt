@@ -17,13 +17,13 @@ include(${SdkRootDirPath}/CMakeLists.txt)
 include(${board}/board_files.cmake)
 
 mcux_add_source(
-    SOURCES led_blinky.c
+    SOURCES mcxa156_application.c
 )
 
 mcux_add_source(
-    SOURCES led_blinky/peripherals.c
-            led_blinky/peripherals.h
+    SOURCES mcxa156_application/peripherals.c
+            mcxa156_application/peripherals.h
 )
 mcux_convert_binary(BINARY ${APPLICATION_BINARY_DIR}/${MCUX_SDK_PROJECT_NAME}.bin)
 mcux_add_config_mex_path( PATH ${board} )
-mcux_add_include(INCLUDES led_blinky .)
+mcux_add_include(INCLUDES mcxa156_application .)
